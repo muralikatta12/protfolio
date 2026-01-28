@@ -7,7 +7,7 @@ import { ProjectsComponent } from './components/projects/projects';
 import { About } from './components/about/about';
 import { Contact } from './components/contact/contact';
 import { CommonModule } from '@angular/common';
-import { Experience } from './components/experience/experience';
+import { ExperienceComponent } from './components/experience/experience';
 import { LucideAngularModule, Github, Linkedin, Mail } from 'lucide-angular';
 
 @Component({
@@ -18,7 +18,7 @@ import { LucideAngularModule, Github, Linkedin, Mail } from 'lucide-angular';
     About,
     Skill,
     ProjectsComponent,
-    Experience,
+    ExperienceComponent,
     Contact,
     NavbarComponent,
     CommonModule,

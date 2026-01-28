@@ -20,44 +20,51 @@ export class ProjectsComponent {
   
   allProjects: Project[] = [
     {
-      title: 'Smart Car Parking System',
-      description: 'An IoT-based solution for real-time slot monitoring and management, providing availability status via a web interface.',
-      technologies: ['Python', 'Raspberry Pi', 'AWS IoT', 'Node.js'],
-      category: 'IoT/Embedded',
-      githubLink: 'https://github.com/muralikatta/smart-parking-iot'
+      title: 'Movie Booking App',
+      description: 'Full-stack movie ticketing application with real-time seat selection, payment integration, and user management dashboard.',
+      technologies: ['C#', 'ASP.NET', 'Angular', 'SQL Server'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/MovieBookingApp'
     },
     {
-      title: 'Enterprise Task Manager (Angular)',
-      description: 'A robust single-page application built for corporate task assignment and tracking using Angular services and reactive forms.',
-      technologies: ['Angular', 'TypeScript', 'Bootstrap', '.NET API'],
-      category: 'Front-End/Angular',
-      githubLink: 'https://github.com/muralikatta/angular-task-manager'
+      title: 'NammaOoru',
+      description: 'Community-driven platform for local business discovery and reviews with geolocation features and advanced filtering.',
+      technologies: ['C#', 'ASP.NET Core', 'Angular', 'PostgreSQL'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/NammaOoru'
     },
     {
-      title: 'GitHub Explorer',
-      description: 'A React application to search, visualize user profiles, and analyze repository statistics from the GitHub REST API.',
-      technologies: ['React', 'JavaScript', 'APIs', 'Material UI'],
-      category: 'Front-End/React',
-      githubLink: 'https://github.com/muralikatta/github-explorer'
+      title: 'Moodly',
+      description: 'Mental wellness tracking application with mood analytics, journaling features, and personalized recommendations.',
+      technologies: ['C#', '.NET', 'Angular', 'MongoDB'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/Moodly'
     },
     {
-      title: 'DSA Tracker CLI',
-      description: 'A command-line utility for tracking Data Structures and Algorithms progress, persisting data to a MySQL database.',
-      technologies: ['C++', 'MySQL', 'CLI'],
-      category: 'Core Language',
-      githubLink: 'https://github.com/muralikatta/dsa-tracker-cli'
+      title: 'LibriSmart',
+      description: 'Digital library management system with book cataloging, borrowing system, and inventory tracking.',
+      technologies: ['C#', 'Entity Framework', 'Angular', 'SQL Server'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/LibriSmart'
     },
     {
-      title: 'Data Migration Tool',
-      description: 'A Python script designed to clean, transform, and migrate large datasets between different SQL database schemas.',
-      technologies: ['Python', 'Pandas', 'SQLAlchemy'],
-      category: 'Data/Backend',
-      githubLink: 'https://github.com/muralikatta/data-migration-tool'
+      title: 'LibriSmart - Library Management System',
+      description: 'Comprehensive library management platform with automated circulation, member management, and reporting dashboards.',
+      technologies: ['C#', 'ASP.NET', 'Angular', 'SQL Server'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/LibriSmart-Library-Management-System'
+    },
+    {
+      title: 'Lung Cancer Detection',
+      description: 'Machine learning model for early detection of lung cancer from CT scan images using deep learning algorithms.',
+      technologies: ['MATLAB', 'Image Processing', 'Machine Learning'],
+      category: 'FSE',
+      githubLink: 'https://github.com/muralikatta12/Lung_Cancer_Detection'
     },
   ];
 
   selectedCategory: string = 'All';
-  categories: string[] = ['All', 'Front-End/Angular', 'Front-End/React', 'IoT/Embedded', 'Data/Backend', 'Core Language'];
+  categories: string[] = ['All', 'FSE'];
 
   get filteredProjects(): Project[] {
     if (this.selectedCategory === 'All') {
